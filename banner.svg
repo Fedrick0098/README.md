@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Dream in Binary banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101828"/><stop offset="0.5" stop-color="#164E63"/><stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101828" stop-opacity="0"/><stop offset="1" stop-color="#101828" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g font-family="Consolas, 'Courier New', monospace">
+    <text x="-10" y="22" font-size="16" fill="#FFFFFF" opacity="0.05" xml:space="preserve">10100010000110001000010000110010001000011111110000111110010101100111110011001111101100100100111</text>
+<text x="-10" y="44" font-size="16" fill="#FFFFFF" opacity="0.11" xml:space="preserve">01110111110000000010110011100111110110000100100000100010111100111110001110001001011010100010011</text>
+<text x="-10" y="66" font-size="16" fill="#FFFFFF" opacity="0.11" xml:space="preserve">00111011110000101010110010101101110000001011000000100010101110011100010000010011000010010011011</text>
+<text x="-10" y="88" font-size="16" fill="#FFFFFF" opacity="0.11" xml:space="preserve">10101010111001001001010100110001111011010111011100000110010111011010010100100010101110000010001</text>
+<text x="-10" y="110" font-size="16" fill="#FFFFFF" opacity="0.11" xml:space="preserve">10110110100001010111100100110000110001101010011011110010100110110000100101011000111010010000000</text>
+<text x="-10" y="132" font-size="16" fill="#FFFFFF" opacity="0.11" xml:space="preserve">10110001101000110100011101100001110010110011111100101011011100000110101011100011110111101011100</text>
+<text x="-10" y="154" font-size="16" fill="#FFFFFF" opacity="0.05" xml:space="preserve">01110110111010010011101101000110110001111111101110000010111100000101011001110111011100010111110</text>
+<text x="-10" y="176" font-size="16" fill="#FFFFFF" opacity="0.08" xml:space="preserve">01110011100000010000001011000101100011110100011000110101101011110010010100101101001100100001000</text>
+<text x="-10" y="198" font-size="16" fill="#FFFFFF" opacity="0.05" xml:space="preserve">11000100101111100001011001111001011011101010101001001111011110000011111101001001111001001001101</text>
+<text x="-10" y="220" font-size="16" fill="#FFFFFF" opacity="0.05" xml:space="preserve">01000111000110011111110100000101011000100010110100000010110010011000100011101000110101000111111</text>
+<text x="-10" y="242" font-size="16" fill="#FFFFFF" opacity="0.08" xml:space="preserve">11110101100101001110000010100110000110100110100010100010110000001011111011111000110110110001110</text>
+<text x="-10" y="264" font-size="16" fill="#FFFFFF" opacity="0.05" xml:space="preserve">00001001000000110001101110110101100010111010011011111101101000111100001111001000001101011001100</text>
+<text x="-10" y="286" font-size="16" fill="#FFFFFF" opacity="0.11" xml:space="preserve">00100011100111000000100000000101010101011101000100011011110000100010110111001010100000000100000</text>
+<text x="-10" y="308" font-size="16" fill="#FFFFFF" opacity="0.11" xml:space="preserve">00001001000000001100001111101110111101010110001010010011010111010010001011011010101110101001101</text>
+  </g>
+  <rect width="1200" height="300" fill="url(#fade)"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="138" font-size="68" font-weight="800" letter-spacing="8" fill="#FFFFFF">DREAM IN BINARY</text>
+    <rect x="520" y="156" width="160" height="4" rx="2" fill="#22D3EE"/>
+    <text x="600" y="200" font-size="24" fill="#E0F2FE" letter-spacing="2">Turning Ideas Into Digital Solutions</text>
+    <text x="600" y="246" font-size="15" font-weight="600" fill="#67E8F9" letter-spacing="5">SOFTWARE  ·  AI  ·  3D  ·  NETWORKING  ·  EDUCATION</text>
+  </g>
+</svg>

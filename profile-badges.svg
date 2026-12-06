@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Origin: Tanzania; Focus: Innovation; Approach: Building Solutions">
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    <rect x="0" y="5" width="270" height="46" rx="8" fill="#228B22"/>
+    <text x="135" y="34" text-anchor="middle" fill="#FFFFFF">ORIGIN · TANZANIA</text>
+    <rect x="315" y="5" width="270" height="46" rx="8" fill="#2563EB"/>
+    <text x="450" y="34" text-anchor="middle" fill="#FFFFFF">FOCUS · INNOVATION</text>
+    <rect x="630" y="5" width="270" height="46" rx="8" fill="#111827"/>
+    <text x="765" y="34" text-anchor="middle" fill="#FFFFFF">BUILDING SOLUTIONS</text>
+  </g>
+</svg>
