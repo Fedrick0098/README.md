@@ -1,12 +1,12 @@
 # Hi, I'm Fedrick 👋
 
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Dream in Binary — Think Beyond Limits. Build Beyond Imagination." />
+  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=85" width="100%" alt="Realistic software developer workspace with laptop and code" />
 </p>
 
 <p align="center">
   <strong>Computer Science Student · Software Developer · Technology Enthusiast</strong><br/>
-  Based in Tanzania 🇹🇿 · Building practical digital solutions with code, AI, and creative technology.
+  Tanzania 🇹🇿 · Building practical digital solutions with software, AI, and creative technology.
 </p>
 
 <p align="center">
@@ -29,6 +29,11 @@ I’m also building **Dream in Binary**, a technology initiative focused on prac
 
 <p align="center">
   <img src="./domains.svg" width="100%" alt="Software engineering, artificial intelligence, 3D and creative technology, IT infrastructure, and technology education" />
+</p>
+
+<p align="center">
+  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=85" width="49%" alt="Technology team collaborating around computers" />
+  <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=85" width="49%" alt="Abstract digital 3D artwork" />
 </p>
 
 ## Technologies
